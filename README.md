@@ -14,4 +14,4 @@ No build step and no dependencies: plain ES modules.
 | `index.html`, `study.css`, `src/ui.js` | The screens: sign-in, Quiz / Flashcards / Dictionary tabs, data sheet (frosted glass look) |
 | `src/view.js` | Screen helpers without the DOM: safe rich text, calculator fields, word test |
 
-Try it locally: `python3 -m http.server` in this folder (sign-in only works from https://hachi-org.github.io/study/). Tests: `npm test` (Node 20+, `node --test`).
+Try it locally: `python3 -m http.server` in this folder (sign-in only works from https://hachi-org.github.io/study/). Tests: `npm test` (Node 20+, `node --test`). Phone check at 390×844 with screenshots: `npm i --no-save playwright-core && node tools/phone-check.mjs` (see TEST-REPORT.md).
