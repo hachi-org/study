@@ -11,5 +11,7 @@ No build step and no dependencies: plain ES modules.
 | `src/store.js` | Local copy, unsent outbox, sync with `/api/quiz/progress`, export and import |
 | `src/auth.js` | Sign-in through hachi-core (fixed server address), verify, sign-out |
 | `src/calc.js` | The seven slide calculators, numbers only |
+| `index.html`, `study.css`, `src/ui.js` | The screens: sign-in, Quiz / Flashcards / Dictionary tabs, data sheet (frosted glass look) |
+| `src/view.js` | Screen helpers without the DOM: safe rich text, calculator fields, word test |
 
-Screens come in a later change. Tests: `npm test` (Node 20+, `node --test`).
+Try it locally: `python3 -m http.server` in this folder (sign-in only works from https://hachi-org.github.io/study/). Tests: `npm test` (Node 20+, `node --test`).
