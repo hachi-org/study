@@ -80,7 +80,12 @@ main.withbar { padding-bottom: calc(env(safe-area-inset-bottom) + 92px); }
 
 /* Slides */
 .formula { font: 15px/1.45 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
-.tablewrap { overflow-x: auto; border-radius: var(--r2); background: rgba(255,255,255,.6); }
+/* Wide tables scroll sideways; a soft shadow on an edge shows there is more (it hides once scrolled to that end) */
+.tablewrap { overflow-x: auto; border-radius: var(--r2); background-color: rgba(255,255,255,.6);
+  background-image: linear-gradient(to right, #f7f7f9 40%, rgba(247,247,249,0)), linear-gradient(to left, #f7f7f9 40%, rgba(247,247,249,0)),
+    radial-gradient(farthest-side at 0 50%, rgba(0,0,0,.28), transparent), radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,.28), transparent);
+  background-position: left, right, left, right; background-size: 28px 100%, 28px 100%, 16px 100%, 16px 100%;
+  background-repeat: no-repeat; background-attachment: local, local, scroll, scroll; }
 table { border-collapse: collapse; font-size: 14px; min-width: 100%; }
 th, td { text-align: left; padding: 8px 10px; vertical-align: top; border-bottom: 1px solid rgba(0,0,0,.06); }
 th { font-weight: 600; color: var(--muted); white-space: nowrap; }
